@@ -1,0 +1,58 @@
+# =========================
+# 1. 仿真与构建目录（iverilog / Verilator / cocotb）
+# =========================
+build/
+sim_build/
+obj_dir/
+*.out
+*.vvp
+*.vcd
+*.fst
+*.gtkw
+*.log
+__pycache__/
+*.pyc
+results.xml
+
+# =========================
+# 2. FPGA 工具产物（Vivado / Quartus）
+# =========================
+# Vivado
+*.jou
+*.str
+*.dmp
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.xpr.bak
+
+# Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.rpt
+*.sof
+*.pof
+
+# =========================
+# 3. 后期 C 程序交叉编译产物（保留源码和链接脚本）
+# =========================
+*.o
+*.elf
+*.bin
+*.dump
+
+# =========================
+# 4. 编辑器与操作系统杂项
+# =========================
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*~
